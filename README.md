@@ -1,3 +1,5 @@
+<h1 align="center">⚠️ 不提供教学 · 所有项目都自己研究 · 也不要问 · 再这样下去停更了 · 没有什么义务了 ⚠️</h1>
+
 # Tesla USB Root · 一键 U 盘 Root 工具（带界面）
 
 基于 [Kaiser-DMr/Tesla-CMD](https://github.com/Kaiser-DMr/Tesla-CMD) 仓库思路制作的本地图形化启动工具，支持 **macOS / Windows / Linux**：自动识别 U 盘、按仓库要求逐项预检、构造 512 字节 Intel ISM 负载、一键备份原扇区并写入整盘 `N-2` 扇区，写入后逐字节回读校验，并支持一键恢复。工具内置三个标签页：
